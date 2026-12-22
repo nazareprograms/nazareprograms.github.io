@@ -3,17 +3,26 @@ const services = document.getElementById("services");
 const prices = document.getElementById("preco");
 
 
-function openModules()
-{
-    modules.classList.add("open");
-    services.classList.add("close")
-    
-}
 
-function open_mod_menu()
+
+function open_mod_menu(event)
 {
-    modules.classList.add("openMenu")
-    modules.classList.add("Fade")
+    event.preventDefault();
+
+    services.classList.add("close");
+
+    prices.classList.remove("open_prices");
+    prices.classList.remove("Fade_prices");
+
+    modules.classList.add("openMenu");
+    modules.classList.add("Fade");
+
+    setTimeout(() => {
+        modules.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }, 1);
 }
 
 function open_price(){
