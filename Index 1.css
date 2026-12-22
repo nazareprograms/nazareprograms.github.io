@@ -93,7 +93,7 @@ body {
 #services,
 #modules,
 #preco {
-    background-color: rgb(187, 1, 187);
+    background: linear-gradient(rgb(253, 1, 232,0.5)50%,rgb(255, 3, 179));
 
    width: 70vw;
     max-width: 500px;
@@ -254,7 +254,7 @@ font-size: clamp(25px, 2vw, 30px);
     
 }
 
-@media (max-width: 750px) {
+@media (max-width: 1000px) {
     
     #logo{
         width: 300px;
