@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@keyframes fade-in {
+    0% {
+        opacity: 0%;
+
+    }
+
+    100% {
+        opacity: 100%;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#see
+{
+    text-align: center;
+}
+
+#naza {
+    font-family: "DM sans";
+    text-align: center;
+    font-size: clamp(40px, 4vw, 59px);
+    ;
+    animation-name: fade-in;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in-out;
+
+
+}
+
+#menu ul {
+    text-align: center;
+    font-size: 30pt;
+    color: black;
+    position: sticky;
+    list-style: square;
+    top: 0;
+    
+    animation-name: fade-in;
+    animation-duration: 1.0s;
+    animation-timing-function: ease-in-out;
+
+
+    padding: 10px;
+    margin: 10px;
+}
+
+ul li {
+
+    display: inline-block;
+
+    padding: auto;
+
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+
+}
+
+
+
+body {
+
+
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, rgb(194, 3, 233,0.5) , rgb(0, 0, 0,1));
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+
+}
+
+#content-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center ;
+    gap: 50px;
+}
+
+#services,
+#modules,
+#preco {
+    background-color: rgb(187, 1, 187);
+
+   width: 70vw;
+    max-width: 500px;
+    height: 100px;
+    overflow: hidden;
+    box-sizing: border-box;
+    transition: height 0.5s;
+    border-radius: 50px;
+    border-style: groove;
+    border-color: rgb(0, 0, 0);
+    animation-name: fade-in;
+
+    animation-duration: 1.0s;
+    animation-timing-function: ease-in-out;
+
+
+
+
+}
+
+#modules:hover li,
+#modules:hover h2,
+#services:hover p,
+#services:hover h2 {
+    opacity: 100%;
+
+}
+
+a {
+    color: black;
+}
+
+#services h2,
+#modules h2,
+#preco h2 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: clamp(32px, 5vw, 40px);
+    margin: 0;
+
+    padding: 30px;
+    text-align: center;
+}
+
+#services p,
+#preco p {
+    font-size: clamp(25px, 2vw, 30px);
+    margin: 0;
+    padding: 10px;
+
+
+}
+
+/*Services__________________________________________*/
+#services.close {
+    height: 100px;
+}
+
+#services:hover {
+    height: 700px;
+}
+
+#services {
+    margin-bottom: 200px;
+}
+
+
+
+
+
+
+/*PRECO__________________________________________________________________________*/
+
+
+#preco:hover {
+    height: 600px;
+}
+
+#preco h3 {
+    font-weight: bold;
+    font-size: clamp(28px, 2vw, 31px);
+    padding: 10px;
+    text-align: center;
+}
+
+#preco.open_prices {
+    height: 600px;
+}
+
+#preco.Fade_prices p {
+    opacity: 100%;
+}
+
+/*MODULES______________________________________________________________________*/
+#modules ol li {
+    list-style-type: square;
+    padding-bottom: 16px;
+font-size: clamp(25px, 2vw, 30px);
+    padding: 10px;
+}
+
+#modules:hover {
+    height: 600px;
+
+}
+
+#modules.open {
+    height: 600px;
+
+}
+
+#modules {
+    transition: height 0.5s ease;
+    margin-bottom: 200px;
+}
+
+
+#modules.openMenu {
+
+    height: 1000px;
+}
+
+#modules.Fade li {
+    opacity: 100%;
+}
+
+
+/*IMGGGGGGG*/
+
+#contact {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10vw;
+    align-content: center;
+
+}
+
+#contact img {
+     width: 200px;
+    height:200px;
+    
+    
+}
+
+#cont_text h1 {
+    text-align: center;
+    margin-left: 6%;
+    font-size: 40pt;
+}
+
+#logo {
+    width: 21vw;
+    height: 40vh;
+}
+#div_img{
+    display: flex;
+    justify-content: center;
+    
+}
+
+@media (max-width: 750px) {
+    
+    #logo{
+        width: 300px;
+    }
+    #div_img{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    #contact img {
+     width: 50px;
+    height:50px;
+    
+    
+}
+}
